@@ -24,7 +24,7 @@ app.post('/usuarios', async (req, res) => {
     // ESTA ES LA MAGIA DE POSTGRES.JS
     // Inserta y devuelve las columnas insertadas en una sola línea
     const result = await sql`
-      INSERT INTO usuarios (nombre, email, telefono)
+      INSERT INTO users (name, email, phone)
       VALUES (${nombre}, ${email}, ${telefono})
       RETURNING *
     `;
